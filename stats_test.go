@@ -53,5 +53,4 @@ func TestStats(t *testing.T) {
 		t.Log(err)
 	}
 	t.Log("Exploratory Build Success Percent:", succp)
-
 }
